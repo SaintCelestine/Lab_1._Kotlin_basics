@@ -1,0 +1,9 @@
+# Project exclude paths
+/.gradle/
+/Basic Syntax/Absence of Semicolons/build/
+/Basic Syntax/Declaring a Mutable Variable (var)/build/
+/Basic Syntax/Declaring an Immutable Variable (val)/build/
+/Basic Syntax/Everything is an Object/build/
+/Basic Syntax/String Templates - Variables/build/
+/Basic Syntax/Type Inference/build/
+/build/
