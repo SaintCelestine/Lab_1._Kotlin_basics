@@ -1,0 +1,9 @@
+class RowScope { fun weight() = "W" }
+class ColumnScope { fun gravity() = "G" }
+fun Row(content: RowScope.() -> String) = RowScope().content()
+fun Column(content: ColumnScope.() -> String) = ColumnScope().content()
+fun testScopes(): String {
+    val rowPart = Row { weight() }
+    val columnPart = Column { gravity() }
+    return rowPart + columnPart
+}
